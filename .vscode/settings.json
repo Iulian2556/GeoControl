@@ -1,0 +1,27 @@
+{
+  "jest.runMode": "on-demand",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "todohighlight.isEnable": true,
+  "todohighlight.keywords": [
+    {
+      "text": "TODO",
+      "color": "red",
+      "backgroundColor": "rgba(0,0,0,0)"
+      // "isWholeLine": true
+    },
+    {
+      "text": "REVIEW",
+      "color": "orange", // "#ff6600",
+      "backgroundColor": "rgba(0,0,0,0)"
+      // "isWholeLine": true
+    },
+    {
+      "text": "NOTE",
+      "color": "green",
+      "backgroundColor": "rgba(0,0,0,0)"
+      // "isWholeLine": true
+    },
+  ],
+}
